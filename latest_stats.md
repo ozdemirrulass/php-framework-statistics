@@ -1,8 +1,8 @@
 ### Stars Count for PHP Frameworks
 
-![Stars Chart](./archive/charts/20261205051825_stars_count.png)
+![Stars Chart](./archive/charts/20261206045607_stars_count.png)
 
 ### Forks Count for PHP Frameworks
 
-![Forks Chart](./archive/charts/20261205051825_forks_count.png)
+![Forks Chart](./archive/charts/20261206045607_forks_count.png)
 
